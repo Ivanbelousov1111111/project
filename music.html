@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style-music.css">
+</head>
+<body>
+      <header class="main-header">
+        <div class="nav">
+        <div>
+            <span>Playboi</span>
+        </div>
+        <div class="navbar">
+            <a class="nav-item" href="index.html">НА ГЛАВНУЮ</a>
+            <a class="nav-item" href="biografy.html">БИОГРАФИЯ</a>
+            <a class="nav-item" href="#">МЕРЧ</a>
+            <a class="nav-item" href="#">МУЗЫКА</a>
+            <a class="nav-item" href="#">КОРЗИНА</a>
+
+    </div>
+    </header>
+    
+       <section class="albums">
+  <div class="albums__header">
+    <h2 class="albums__title">ПОПУЛЯРНЫЕ АЛЬБОМЫ</h2>
+    <div class="albums__controls">
+      <button class="albums__btn" id="prev">&#8592;</button>
+      <button class="albums__btn" id="next">&#8594;</button>
+    </div>
+  </div>
+
+  <div class="albums__track">
+    <div class="albums__list" id="albumsList">
+       
+
+       <div class="album-card">
+        <img src="img/https___images.genius.com_6ac65b919ce5339d3f2707c03b8909ec.1000x1000x1 (1).jpg" alt="" class="album-card__img">
+        <div class="album-card__info">
+          <span class="album-card__year">2025</span>
+          <p class="album-card__name">BABY BOI</p>
+        </div>
+      </div>
+
+      <div class="album-card">
+        <img src="img/S600xU.webp" alt="" class="album-card__img">
+        <div class="album-card__info">
+          <span class="album-card__year">2025</span>
+          <p class="album-card__name">I AM MUSIC</p>
+        </div>
+      </div>
+      <div class="album-card">
+        <img src="img/S600xU.webp" alt="" class="album-card__img">
+        <div class="album-card__info">
+          <span class="album-card__year">2025</span>
+          <p class="album-card__name">MUSIC — SORRY 4 DA WAIT </p>
+        </div>
+      </div>
+
+      <div class="album-card">
+        <img src="img/orig.webp" alt="" class="album-card__img">
+        <div class="album-card__info">
+          <span class="album-card__year">2025</span>
+          <p class="album-card__name">Whole Lotta Red</p>
+        </div>
+      </div>
+
+      <div class="album-card">
+        <img src="img/Die_Lit_by_Playboi_Carti.jpg" alt="" class="album-card__img">
+        <div class="album-card__info">
+          <span class="album-card__year">2018</span>
+          <p class="album-card__name">Die Lit </p>
+        </div>
+      </div>
+
+      <div class="album-card">
+        <img src="img/800x800cc.jpg" alt="" class="album-card__img">
+        <div class="album-card__info">
+          <span class="album-card__year">2017</span>
+          <p class="album-card__name"></p>
+        </div>
+      </div>
+
+      <div class="album-card">
+        <img src="img/https___images.genius.com_62f4a404267fc809a4174d11b53a46b9.499x499x1.jpg" alt="" class="album-card__img">
+        <div class="album-card__info">
+          <span class="album-card__year">2015</span>
+          <p class="album-card__name">death in tune</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <section class="tracks">
+  <h2 class="tracks__title">ПОПУЛЯРНЫЕ ТРЕКИ</h2>
+
+  <ul class="tracks__list">
+
+    <li class="track">
+      <img src="img/orig (1).webp" alt="" class="track__img">
+      <span class="track__name">The Weeknd, Playboi Carti-Timeless </span>
+    </li>
+
+    <li class="track">
+      <img src="img/orig (1).webp" alt="" class="track__img">
+      <span class="track__name">The Weeknd, Playboi Carti, Madonna-Popular</span>
+    </li>
+
+    <li class="track">
+      <img src="img/orig (1).webp" alt="" class="track__img">
+      <span class="track__name">Playboi Carti-Magnolia</span>
+    </li>
+
+    <li class="track">
+      <img src="img/orig (1).webp" alt="" class="track__img">
+      <span class="track__name">Playboi Carti-EVIL J0RDAN</span>
+    </li>
+
+    <li class="track">
+      <img src="img/orig (1).webp" alt="" class="track__img">
+      <span class="track__name">Trippie Redd, Playboi Carti-Miss The Rage</span>
+    </li>
+     <li class="track">
+      <img src="img/orig (1).webp" alt="" class="track__img">
+      <span class="track__name">Playboi Carti-Sky</span>
+    </li>
+
+  </ul>
+</section>
+<section class="container">
+  <h4>Хотите получать уведомления о новых песнях?</h4>
+<form id="musicForm">
+   <label for="name"><h2>Name</h2></label>
+  <input type="text"  id="name" name="name" placeholder="ФИО" required>
+  <label for="email"><h2>Email</h2></label>
+  <input type="email" id="email" placeholder="Email" required>
+  <label for="name"><h2>Number</h2></label>
+  <input type="tel" id="Number" placeholder="Телефон" required>
+  <label for="name"><h2>День of births</h2></label>
+  <input type="date"   required>
+  <button type="submit" id="submit">Подтвердить</button>
+</form>
+</section>
+  
+
+ <script src="music.js"></script>
+</body>
+</html>
